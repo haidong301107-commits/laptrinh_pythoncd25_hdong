@@ -1,1 +1,1 @@
-print("Xin chào Python!")
+print("Xin chào Python")
