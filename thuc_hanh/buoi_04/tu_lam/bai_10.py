@@ -1,8 +1,9 @@
 try:
-    tuoi = int(input("Nhập tuổi của bạn: "))
-    if tuoi < 0:
-        print("Tuổi không hợp lệ!")
-    else:
-        print("Tuổi của bạn là:", tuoi, "tuổi")
-except ValueError:
-    print("Cần Nhâp một số nguyên hợp lệ!")
+   tuoi_nhap =input("Nhập tuổi của bạn: ")
+   tuoi = int(tuoi_nhap)
+except Exception as e:
+    print("Có lỗi xảy ra:", e)
+else:
+    if tuoi > 0:
+        print("Tuổi của bạn là:", tuoi)
+        
